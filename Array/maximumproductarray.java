@@ -1,4 +1,4 @@
-public class Solution {
+public class maximumproductarray {
     public int maxProduct(int[] nums) {
         int max = Integer.MIN_VALUE;
         int product = 1;
